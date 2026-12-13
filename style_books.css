@@ -1,0 +1,263 @@
+
+/* بخش اختصاصی کتاب‌ها */
+
+.books-section {
+    width: 100%;
+    direction: rtl;
+}
+
+/* عنوان صفحه */
+
+.books-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.books-header h2 {
+    color: #8ed8ff;
+    font-size: clamp(19px, 2vw, 25px);
+    margin-bottom: 10px;
+}
+
+.books-header p {
+    color: #b8d4f0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* نوار جستجو */
+
+.books-search {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 28px;
+    padding: 5px;
+    border-radius: 13px;
+    background: rgba(6, 26, 53, 0.75);
+    border: 1px solid rgba(142, 216, 255, 0.25);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.books-search:focus-within {
+    border-color: #8ed8ff;
+    box-shadow: 0 0 12px rgba(38, 132, 217, 0.25);
+}
+
+.books-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.books-search input::placeholder {
+    color: #88a8c9;
+}
+
+.books-search button {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 10px;
+    background: #1769a8;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.books-search button:hover {
+    background: #2684d9;
+}
+
+.books-search button img {
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
+}
+
+/* محل نمایش کتاب‌ها */
+
+.books-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+/* نوار هر کتاب */
+
+.books-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 17px 22px;
+    background: rgba(6, 26, 53, 0.75);
+    border: 1px solid rgba(142, 216, 255, 0.18);
+    border-radius: 15px;
+    transition: 0.25s ease;
+}
+
+.books-card:hover {
+    border-color: #8ed8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* نام کتاب */
+
+.books-card h3 {
+    flex: 1;
+    min-width: 150px;
+    color: #8ed8ff;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* دکمه‌های دانلود */
+
+.books-buttons {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-shrink: 0;
+}
+
+.books-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 135px;
+    padding: 10px 13px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition: 0.25s ease;
+}
+
+.telegram-btn {
+    color: #ffffff;
+    background: #1769a8;
+}
+
+.telegram-btn:hover {
+    background: #2684d9;
+}
+
+.internal-btn {
+    color: #8ed8ff;
+    background: rgba(142, 216, 255, 0.08);
+    border: 1px solid rgba(142, 216, 255, 0.3);
+}
+
+.internal-btn:hover {
+    background: rgba(142, 216, 255, 0.16);
+}
+
+.books-btn[aria-disabled="true"] {
+    opacity: 0.45;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+/* پیام نبود نتیجه */
+
+.books-empty {
+    width: 100%;
+    padding: 25px;
+    color: #b8d4f0;
+    text-align: center;
+}
+
+/* صفحه‌بندی */
+
+.books-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 28px;
+}
+
+.books-pagination button {
+    min-width: 38px;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid rgba(142, 216, 255, 0.25);
+    border-radius: 9px;
+    background: rgba(6, 26, 53, 0.8);
+    color: #b8d4f0;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.books-pagination button:hover:not(:disabled),
+.books-pagination button.active {
+    background: #1769a8;
+    border-color: #8ed8ff;
+    color: #ffffff;
+}
+
+.books-pagination button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 700px) {
+
+    .books-card {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .books-card h3 {
+        font-size: 14px;
+    }
+
+    .books-buttons {
+        width: 100%;
+    }
+
+    .books-btn {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 6px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .books-header {
+        margin-bottom: 22px;
+    }
+
+    .books-header p {
+        font-size: 12.5px;
+    }
+
+    .books-search {
+        margin-bottom: 22px;
+    }
+
+    .books-search input {
+        font-size: 13px;
+        padding: 10px;
+    }
+}
