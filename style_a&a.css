@@ -1,0 +1,179 @@
+/* بخش اصلی سوالات متداول */
+.faq-content {
+    padding: 32px 28px;
+}
+
+/* عنوان صفحه */
+.faq-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.faq-header h2 {
+    color: #8ed8ff;
+    font-size: clamp(20px, 2.5vw, 27px);
+    margin-bottom: 12px;
+}
+
+.faq-header p {
+    color: #b8d4f0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* فهرست سوالات */
+.faq-list {
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* هر سوال */
+.faq-item {
+    background: transparent;
+    border: 1px solid rgba(142, 216, 255, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.25s ease;
+}
+/* عنوان قابل کلیک سوال */
+.faq-item summary {
+    background: #123b65;
+    position: relative;
+    list-style: none;
+    cursor: pointer;
+    padding: 19px 48px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.9;
+    transition: color 0.25s ease;
+}
+
+/* حذف فلش پیش‌فرض مرورگر */
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::marker {
+    content: "";
+}
+
+/* آیکون باز و بسته شدن */
+.faq-item summary::before {
+    content: "+";
+    position: absolute;
+    right: 17px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 23px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    color: #8ed8ff;
+    background: rgba(38, 132, 217, 0.18);
+    font-size: 20px;
+    font-weight: 400;
+    transition: transform 0.25s ease,
+                background-color 0.25s ease;
+}
+
+/* حالت سوال باز */
+.faq-item[open] {
+    border-color: rgba(142, 216, 255, 0.55);
+    background: transparent;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+.faq-item[open] summary {
+    background: #123b65;
+    color: #8ed8ff;
+    border-bottom: 1px solid rgba(142, 216, 255, 0.2);
+}
+
+.faq-item[open] summary::before {
+    content: "−";
+    transform: translateY(-50%) rotate(180deg);
+    background: rgba(38, 132, 217, 0.35);
+}
+
+/* بخش پاسخ */
+.faq-answer {
+    background: #061a35;
+    padding: 18px 22px 20px;
+    animation: faqAnswerEnter 0.3s ease both;
+}
+
+.faq-answer p {
+    color: #c5dcf2;
+    font-size: 13.5px;
+    line-height: 2.1;
+    text-align: justify;
+}
+
+/* انیمیشن نمایش پاسخ */
+@keyframes faqAnswerEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* افکت هاور */
+.faq-item summary:hover {
+    color: #8ed8ff;
+}
+
+/* تنظیمات موبایل */
+@media (max-width: 600px) {
+
+    .faq-content {
+        padding: 24px 14px;
+    }
+
+    .faq-header {
+        margin-bottom: 24px;
+    }
+
+    .faq-header p {
+        font-size: 13px;
+    }
+
+    .faq-list {
+        gap: 11px;
+    }
+
+    .faq-item {
+        border-radius: 12px;
+    }
+
+    .faq-item summary {
+        padding: 15px 43px 15px 12px;
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .faq-item summary::before {
+        right: 12px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .faq-answer {
+        padding: 14px 14px 17px;
+    }
+
+    .faq-answer p {
+        font-size: 12.5px;
+        line-height: 2;
+    }
+}
