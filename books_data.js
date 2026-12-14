@@ -11,14 +11,14 @@ const booksList = [
         name: "کتاب نظریه اساسی مدار ها وشبکه ها",
         tags: ["کتاب نظریه اساسی مدار ها وشبکه ها", "جبه دار", "مدار های‌ الکتریکی1و2"],
         telegramLink: "https://t.me/IAUShirazEEBooks/5",
-        internalLink: "",
+        internalLink: "https://ble.ir/IAUShirazEEBooks/-2020575277188124345/1797178158378",
     },
       {
         id: 3,
         name: "Schaum's Outline of Theory and Problems of Electric Circuits",
         tags: ["Schaum's Outline of Theory and Problems of Electric Circuits", "مدار های‌ الکتریکی1و2", "مدار"],
         telegramLink: "https://t.me/IAUShirazEEBooks/6",
-        internalLink: "",
+        internalLink: "https://ble.ir/IAUShirazEEBooks/-5616955374366073683/1797181053946",
     },
         {
         id: 4,
